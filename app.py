@@ -1,6 +1,7 @@
 from openai import OpenAI
 import streamlit as st
 from streamlit_js_eval import streamlit_js_eval
+client = OpenAI(api_key=st.secrets["OPENAI_API_KEY"])
 
 # ADD THIS FUNCTION HERE
 def show_feedback():
